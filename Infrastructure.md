@@ -13,14 +13,15 @@ TCP ports assigned to PCS services
 
 Public services:
 * 9000: PCS WebUI
-* 9001: PCS Authentication web service
+* 9001: User Management web service
 * 9002: IoT Hub Manager web service
 * 9003: Device Simulation web service
 * 9004: Device Telemetry web service
-* 9005: PCS UI Config web service
-* 9006: UX analytics
+* 9005: PCS Configuration web service
+* 9006: Customer Diagnostics web service
 
 Internal services:
-* 9021: Authentication adapter web service (not used)
+* 9021: ~Authentication adapter web service~ (not used)
 * 9022: Storage Adapter web service
-* 9023: D2C Streaming web service
+* 9023: Telemetry Agent web service
+* 9024: ASA Manager web service
