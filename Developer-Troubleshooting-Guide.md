@@ -9,6 +9,7 @@ If you are unable to find the solution to an issue here, please check out our [D
 * [View logs for a deployed service](#view-logs-for-a-deployed-service)
 * [How do I know if telemetry is flowing?](#how-do-i-know-if-telemetry-is-flowing)
 * [Pull the logs to a local machine for a container](#pull-the-logs-to-a-local-machine-for-a-container)
+* [Resolve errors for resource provider registration](#Resolve-errors-for-resource-provider-registration)
 
 ## What to do when a deployment fails
 When starting a new deployment from the pcs-cli, you may see output showing one of the deployed resources fails. More information is available from portal.azure.com under Resource Groups > Your Resource Group > Deployments > Your Deployment > Operation Details.
@@ -69,3 +70,5 @@ If telemetry is flowing, you should see the telemetry on the dashboard page. If 
 1. Check the logs for the telemetry service, and the telemetry agent service on the VM, see [View logs for a deployed service](#view-logs-for-a-deployed-service)
 1. Disable auth and send sample requests via Postman. 
 
+## Resolve errors for resource provider registration
+If deployment is failed because a resource is not available in a selected region, follow [the instruction](https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-manager-register-provider-errors#solution-3---azure-portal).
